@@ -53,3 +53,7 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# datasets not to be shared with git hib
+dataA.csv
+dataB.csv
